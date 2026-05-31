@@ -1,0 +1,17 @@
+security-monitoring-dashboard/
+│
+├── README.md
+├── screenshots/
+│   ├── dashboard-overview.png
+│   ├── alerts.png
+│   └── log-analysis.png
+│
+├── configurations/
+│   ├── alerts.conf
+│   └── inputs.conf
+│
+├── reports/
+│   └── security-monitoring-report.pdf
+│
+└── sample-logs/
+    └── sample_syslog.log
